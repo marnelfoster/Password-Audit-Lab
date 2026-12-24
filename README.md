@@ -17,10 +17,11 @@ An isolated Windows and Manjaro QEMU lab assessing synthetic account password st
 
 ## Project files
 
-- [Report](report/password-audit-report.pdf)
-- [Presentation](presentation/controlled-password-audit-lab.pptx)
-- [Results](results/audit-results-summary.csv)
-- [Methodology](methodology/testing-methodology.md)
+- [Report](report/)
+- [Presentation (PDF)](presentation/password-audit-lab-presentation.pdf)
+- [Presentation (PowerPoint)](presentation/password-audit-lab-presentation.pptx)
+- [Results](results/)
+- [Methodology](methodology/)
 - [Limitations](results/limitations-and-validation.md)
 
-All accounts were synthetic. No production systems were tested. Screenshots are retained as academic evidence; review them for visible credentials or hashes before public upload.
+All accounts were synthetic. No production systems were tested. Screenshots are retained as academic evidence; reviewed them for visible credentials and hashes before public upload.
