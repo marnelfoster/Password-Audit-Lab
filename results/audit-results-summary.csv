@@ -1,0 +1,5 @@
+group,accounts,recovered,not_recovered,recovery_rate
+Weak,6,6,0,100%
+Medium,8,0,8,0%
+Strong,6,0,6,0%
+Total,20,6,14,30%
