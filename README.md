@@ -18,7 +18,7 @@ An isolated Windows and Manjaro QEMU lab assessing synthetic account password st
 ## Project files
 
 - [Report](report/)
-- [Presentation (PDF)](password-audit-lab-presentation.pdf)
+- [Presentation (PDF)](password-audit-lab-presentation%20%281%29.pdf)
 - [Presentation (PowerPoint)](password-audit-lab-presentation.pptx)
 - [Results](results/)
 - [Methodology](methodology/)
